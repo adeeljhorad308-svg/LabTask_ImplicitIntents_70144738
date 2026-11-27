@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">UOL Help Desk</string>
+
+    <!-- Home screen -->
+    <string name="logo_description">University logo</string>
+    <string name="home_title">UOL Help Desk</string>
+    <string name="home_subtitle">Reach the university in one tap</string>
+    <string name="hint_name">Your name</string>
+    <string name="btn_website">Visit Website</string>
+    <string name="btn_call">Call Help Desk</string>
+    <string name="btn_map">Find Campus</string>
+    <string name="btn_request">Send a Request</string>
+
+    <!-- Request screen -->
+    <string name="request_title">Send a Request</string>
+    <string name="greeting">Hello, %1$s! How can we help you today?</string>
+    <string name="hint_phone">Phone number (03XXXXXXXXX)</string>
+    <string name="btn_call_number">Call This Number</string>
+    <string name="hint_link">Web link (e.g. www.uol.edu.pk)</string>
+    <string name="btn_open_link">Open Link</string>
+</resources>
